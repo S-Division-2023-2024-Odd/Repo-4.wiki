@@ -13,6 +13,9 @@
 #  FUNCTION TREE
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/a5248482-9ce5-4c3c-914c-20fd42bd377c)
+ # Morphological chart
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/a86ae819-c7a8-4006-8e7b-61f6490dcf0a)
 
 # Subsystem Identification 
 
