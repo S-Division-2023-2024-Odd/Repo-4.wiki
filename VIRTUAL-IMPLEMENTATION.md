@@ -11,6 +11,18 @@
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/ab923a2d-6ec7-4dec-a269-92134edebb58)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/f70ceeb3-112a-46e7-bda4-287ddec4923e)
 
+2. RATCHET MECHANISM:
+3D MODELLING:
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/e14a545c-3db0-481f-991e-b0f5327c3448)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/b3abee68-acc5-4c27-b96d-ce186df94f9c)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/89732a8a-2305-4b5b-a650-75b0addc0995)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/06811166-21c4-4f90-bfa1-33c6d1fd385b)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bda26177-e462-4f20-8347-4d8fd75d8b74)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/b2a36fea-8785-4083-9e8f-9db65c5730de)
+
+
+2D SKETCHES:
+
 
 # CIRCUIT DIAGRAM:
 
