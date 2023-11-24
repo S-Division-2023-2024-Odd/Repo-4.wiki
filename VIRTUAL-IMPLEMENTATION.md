@@ -33,6 +33,40 @@
 ![WhatsApp Image 2023-11-24 at 21 04 55_7d61cb9a](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bb6a5cb8-9779-48dd-aba9-e534d6a956f4)
 ![WhatsApp Image 2023-11-24 at 21 05 10_8cf2e460](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/89decddc-bd6b-42fe-b3e3-e36d51a1efa4)
 
+3.GRASHOP'S CRANCK ROCKER MECHANISM:
+   2D MODELS:-
+
+![WhatsApp Image 2023-11-24 at 23 31 46_c9694f6b](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/b0324efc-62ee-4161-b59f-d838f4d93278)
+![WhatsApp Image 2023-11-24 at 23 33 53_27b17e68](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/74fbe055-ec4c-4779-bd8d-327cf6308f89)
+![WhatsApp Image 2023-11-24 at 23 36 55_409170a2](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/cc82b7d3-8adb-4d2a-89b2-2a5194094782)
+![WhatsApp Image 2023-11-24 at 23 36 56_985f8265](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/3c8b8bba-53ee-4332-836f-e1f7f5642321)
+![WhatsApp Image 2023-11-24 at 23 36 57_fe871341](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/491c0a9d-4512-4752-8876-db2b651d38eb)
+![WhatsApp Image 2023-11-24 at 23 36 57_ed9a4994](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/a77957bd-d3f3-4442-8682-d002ffc89f7a)
+![WhatsApp Image 2023-11-24 at 23 36 58_5ea5b1c5](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/569a9232-5f45-4ba6-8299-80ed5074bf1a)
+
+3D COMPONENTS:---
+
+![Screenshot (14)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/967c73eb-9de0-4467-b528-08081d08dc58)
+![Screenshot (15)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/e614a769-671f-4a80-b23e-761ea9a39d3c)
+![Screenshot (16)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/8b19b661-c902-4ab9-a695-9cc2cffadd2b)
+![Screenshot (17)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/e20dac3d-179d-4464-a0ac-a4a49cf66210)
+![Screenshot (18)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/b4e74d32-a86e-4313-8aa4-de28cb7e0074)
+![Screenshot (19)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/edcdf798-6515-4d4a-9276-2c305542ce90)
+![Screenshot (20)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/2f33acb9-ac65-444f-afe0-98d06cc4335b)
+![Screenshot (21)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/298a3645-e635-46f6-99e3-03c4976f7675)
+
+3D MODEL :--
+
+![Screenshot (9)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/5b8e9b36-3735-4162-901d-daaddf3fd43e)
+![Screenshot (10)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/cd8174f0-46e6-48be-b804-e332adc9dc77)
+![Screenshot (11)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/8908af13-e01b-4f33-b6a6-542afdbb8538)
+![Screenshot (12)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/1f7565fa-72be-492b-a75f-26576742f184)
+![Screenshot (13)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/737e5719-991e-4a9e-9246-1945652db1f4)
+
+
+
+
+
 
 
 # CIRCUIT DIAGRAM:
