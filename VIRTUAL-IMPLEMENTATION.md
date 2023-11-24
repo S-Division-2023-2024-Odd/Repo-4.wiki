@@ -22,6 +22,11 @@
 
 
 2D SKETCHES:
+![WhatsApp Image 2023-11-24 at 21 04 05_300c3269](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/fc2c3306-1945-44ad-a34e-f767b3eab144)
+![WhatsApp Image 2023-11-24 at 21 04 44_2d46d015](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/62954b32-d8bc-4152-b947-3a168445e79c)
+![WhatsApp Image 2023-11-24 at 21 04 55_7d61cb9a](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bb6a5cb8-9779-48dd-aba9-e534d6a956f4)
+![WhatsApp Image 2023-11-24 at 21 05 10_8cf2e460](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/89decddc-bd6b-42fe-b3e3-e36d51a1efa4)
+
 
 
 # CIRCUIT DIAGRAM:
