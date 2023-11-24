@@ -1,5 +1,5 @@
 # 2D & 3D MODELLING:
-  1.SLIDER CRANK MECHANISM:
+## 1.SLIDER CRANK MECHANISM:
   2D SKETCHES:
 ![WhatsApp Image 2023-11-24 at 16 25 25_42c0c547](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/707b31b5-1cc8-465f-a99a-4067eb9996d9)
 ![WhatsApp Image 2023-11-24 at 16 25 25_a9a637fb](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/700bc5e8-be68-44f4-a543-1afb612a0b87)
@@ -18,7 +18,7 @@
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/ab923a2d-6ec7-4dec-a269-92134edebb58)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/f70ceeb3-112a-46e7-bda4-287ddec4923e)
 
-2. RATCHET MECHANISM:
+## 2. RATCHET MECHANISM:
 3D MODELLING:
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/e14a545c-3db0-481f-991e-b0f5327c3448)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/b3abee68-acc5-4c27-b96d-ce186df94f9c)
@@ -48,12 +48,12 @@
 |7. |Jumper Wires| Off the shelf component| Male to female and male to male| 1 pack|
 |8. |Nuts and bolts| Off the shelf component|-|-|
 |A. |SLIDER CRANK MECHANISM|-|-|-|-|
-|1. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|2. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|3. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|6. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|1. |Ground/Base| Acrylic sheet|(100x50x15)mm|1|Laser cutting and bending|
+|2. |Slider| Acrylic sheet|(30x30x10)mm+(10x8)mm|1|Laser cutting and bending|
+|3. |Connecting rod | Acrylic sheet|(148x12x8)mm|1|Laser cutting and bending|
+|4. |Right crank/Crank arm| Acrylic sheet|(70x12x8)mm|1|Laser cutting and bending|
+|5. |Pin| Acrylic sheet|(16x10)mm|1|Laser cutting and bending|
+|6. |-| Acrylic sheet|(80x50x10)mm|1|Laser cutting and bending|
 |B. |RATCHET MECHANISM|-|-|-|-|
 |1. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |2. |-| Acrylic sheet|-|1|Laser cutting and bending|
