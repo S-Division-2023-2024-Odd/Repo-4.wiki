@@ -57,11 +57,11 @@
 |5. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |6. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |B. |RATCHET MECHANISM|-|-|-|-|
-|1. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|2. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|3. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|1. |Ratchet| Acrylic sheet|-|1|Laser cutting and bending|
+|2. |Stand for ratchet| Acrylic sheet|-|1|Laser cutting and bending|
+|3. |Pawl| Acrylic sheet|-|1|Laser cutting and bending|
+|4. |Stand for Pawl| Acrylic sheet|-|1|Laser cutting and bending|
+|5. |Handle| Acrylic sheet|-|1|Laser cutting and bending|
 |C. |
 
 
