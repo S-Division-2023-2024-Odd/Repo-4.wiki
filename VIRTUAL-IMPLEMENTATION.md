@@ -1,6 +1,12 @@
 # 2D & 3D MODELLING:
   1.SLIDER CRANK MECHANISM:
   2D SKETCHES:
+![WhatsApp Image 2023-11-24 at 16 25 23_11937288](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/14d4f637-5b6f-4366-9142-9e5c215717e6)
+![WhatsApp Image 2023-11-24 at 16 25 24_3840f00c](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bde42044-7683-4dcd-9189-a7493d388d9e)
+![WhatsApp Image 2023-11-24 at 21 14 07_93fc62d8](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/82993781-d54e-40a4-9fec-d973847afadc)
+![WhatsApp Image 2023-11-24 at 21 15 47_4e09d9b8](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/6dc60c6e-bedb-41d1-b31f-eff1cbdad0b2)
+![WhatsApp Image 2023-11-24 at 21 16 18_d040152a](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/29805f73-6f06-46e7-912f-841bf7c8feb8)
+![WhatsApp Image 2023-11-24 at 21 16 48_608de847](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/f789b022-f4e3-42bc-93b1-a9586ec3ded4)
 
   3D MODELLING:
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/db449189-554e-453a-acfb-a12cb187bebd)
