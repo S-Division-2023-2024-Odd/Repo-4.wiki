@@ -29,3 +29,29 @@
 # FLOW CHART:
 
 # BILL OF MATERIALS:
+|Sl.no| Parts name| Name of the consumable| Specification| Quantity| Fabrication process if needed|
+|-----|-----------|-----------------------|--------------|---------|------------------------------|
+|1. |Base| Acrylic sheet| Dimension(2ftx2ft) |1|Laser cutting and bending|
+|2. |Arduino mega-2560|Off the shelf component| Mega 2560|-|
+|3. |Breadboard| Off the shelf component|175mmx67mmx8mm|1|-|
+|4. |Dc motor| Off the shelf component|12v 10rpm|6|-|
+|5. |Adapter| Off the shelf component|12v |1|-|
+|6. |Motor drive| Relay double channel 5v|1|-|
+|7. |Jumper Wires| Off the shelf component| Male to female and male to male| 1 pack|
+|8. |Nuts and bolts| Off the shelf component|-|-|
+|A. |SLIDER CRANK MECHANISM|-|-|-|-|
+|1. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|2. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|3. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|6. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|B. |RATCHET MECHANISM|-|-|-|-|
+|1. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|2. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|3. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|C. |
+
+
