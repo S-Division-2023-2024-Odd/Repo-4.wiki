@@ -11,6 +11,17 @@
 
 3D MODELLING;
 
+
+2.RATCHET MECHANISM:
+  3D MODELLING:
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/9c1cb917-83e9-42da-838d-713c9ac796f7)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/49e9e88f-e727-4356-83cd-57e76c7961f0)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/16722028-ba42-45db-a190-b90d7efd5a22)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/269a47b9-8254-4e0f-960e-d09452641186)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/55d708ea-6cc2-4702-9757-dabab6eaa919)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/9993ddd5-fae8-4356-99b7-a74392415011)
+
+
 # CIRCUIT DIAGRAM:
 
 # FLOW CHART:
