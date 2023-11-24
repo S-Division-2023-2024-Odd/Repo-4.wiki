@@ -1,6 +1,12 @@
 # 2D & 3D MODELLING:
   1.SLIDER CRANK MECHANISM:
   2D SKETCHES:
+![WhatsApp Image 2023-11-24 at 16 25 25_ebe188c1](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/b4017ffb-97e3-45b1-a17f-ffceb4eb43f0)
+![WhatsApp Image 2023-11-24 at 16 25 25_fda86073](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/9860f939-9fbc-4421-8c8d-a660d3c3e274)
+![WhatsApp Image 2023-11-24 at 21 14 08_d2767055](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bd1f74d1-cf43-482a-a10d-fd5bec6289a3)
+![WhatsApp Image 2023-11-24 at 21 15 48_18334c35](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/16db0b5b-03ca-46d6-86f9-a69d2f8edbe4)
+![WhatsApp Image 2023-11-24 at 21 16 19_3839ef69](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/dec9503c-ea48-466d-bd1b-9a6b484eabc2)
+![WhatsApp Image 2023-11-24 at 21 16 49_8a94f4f6](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/350fef9f-aa2b-4be9-aaa6-b0165631c67b)
 
   3D MODELLING:
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/db449189-554e-453a-acfb-a12cb187bebd)
@@ -52,11 +58,11 @@
 |5. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |6. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |B. |RATCHET MECHANISM|-|-|-|-|
-|1. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|2. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|3. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|1. |Ratchet| Acrylic sheet|(3.14*50*50)|1|Laser cutting and bending|
+|2. |Pawl| Acrylic sheet|15*2|1|Laser cutting and bending|
+|3. |Handle for ratchet| Acrylic sheet|45*9*9|1|Laser cutting and bending|
+|4. |Stand for pawl| Acrylic sheet|(60*15)+(2*3*10*30)|1|Laser cutting and bending|
+|5. |Stand for ratchet| Acrylic sheet|(60*20)+(30*20)|1|Laser cutting and bending|
 |C. |
 
 
