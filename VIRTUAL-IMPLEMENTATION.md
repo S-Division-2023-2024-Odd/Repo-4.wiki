@@ -1,6 +1,13 @@
 # 2D & 3D MODELLING:
   1.SLIDER CRANK MECHANISM:
   2D SKETCHES:
+![WhatsApp Image 2023-11-24 at 16 25 25_42c0c547](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/707b31b5-1cc8-465f-a99a-4067eb9996d9)
+![WhatsApp Image 2023-11-24 at 16 25 25_a9a637fb](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/700bc5e8-be68-44f4-a543-1afb612a0b87)
+![WhatsApp Image 2023-11-24 at 16 25 24_a6d198f6](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/c7f9447b-1599-4da1-9541-f9033af9aed2)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/1e9b61b3-a662-45f3-bdda-a850b6bf526e)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/4e196cdb-2b68-4bcc-a590-94a2f380a075)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/d06c27f7-d195-46ed-96e5-9df40b342695)
+
 
   3D MODELLING:
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/db449189-554e-453a-acfb-a12cb187bebd)
@@ -22,6 +29,7 @@
 
 
 2D SKETCHES:
+
 
 
 # CIRCUIT DIAGRAM:
