@@ -86,7 +86,7 @@
 
 ![Screenshot (218)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/163c496a-4898-4055-969b-300d092d6c14)
 
-# FLOW CHART:
+
 
 # BILL OF MATERIALS:
 |Sl.no| Parts name| Name of the consumable| Specification| Quantity| Fabrication process if needed|
