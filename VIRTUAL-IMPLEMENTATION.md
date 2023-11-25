@@ -72,8 +72,8 @@
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/c1a90975-3e34-4dac-9271-5491b45dd84f)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/2f41eb4c-c63d-4ff3-8a2d-18bda3dcc805)
 
-#Scotch Yoke mechansim
-2D sketches
+# SCOTCH YOKE MECHANISM
+## 2D sketches
 
 # FLOW CHART
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/2813e886-66e5-4b74-bcfd-232c755c9a17)
