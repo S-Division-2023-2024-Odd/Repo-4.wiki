@@ -103,12 +103,12 @@
 |7. |Jumper Wires| Off the shelf component| Male to female and male to male| 1 pack|
 |8. |Nuts and bolts| Off the shelf component|-|-|
 |A. |SLIDER CRANK MECHANISM|-|-|-|-|
-|1. |-| Acrylic sheet|(100x50x15) mm|1|Laser cutting and bending|
-|2. |-| Acrylic sheet|(30x30x10) mm+(10x8) mm|1|Laser cutting and bending|
-|3. |-| Acrylic sheet||1|Laser cutting and bending|
-|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|6. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|1. |Base/ground| Acrylic sheet|(100x50x15) mm|1|Laser cutting and bending|
+|2. |Slider| Acrylic sheet|(30x30x10) mm+(10x8) mm|1|Laser cutting and bending|
+|3. |Connecting rod| Acrylic sheet|(148x12x15) mm|1|Laser cutting and bending|
+|4. |Right crank| Acrylic sheet|(70x12x15) mm|1|Laser cutting and bending|
+|5. |Pin| Acrylic sheet|(16x10) mm|1|Laser cutting and bending|
+|6. |-| Acrylic sheet|(80x50x10)mm|1|Laser cutting and bending|
 |B. |RATCHET MECHANISM|-|-|-|-|
 |1. |Ratchet| Acrylic sheet|-|1|Laser cutting and bending|
 |2. |Stand for ratchet| Acrylic sheet|-|1|Laser cutting and bending|
