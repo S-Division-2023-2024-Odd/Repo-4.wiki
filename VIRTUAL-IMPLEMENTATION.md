@@ -102,6 +102,11 @@
 |3. |Pawl| Acrylic sheet|-|1|Laser cutting and bending|
 |4. |Stand for Pawl| Acrylic sheet|-|1|Laser cutting and bending|
 |5. |Handle| Acrylic sheet|-|1|Laser cutting and bending|
-|C. |
-
+|C. |CRANK ROCKER MECHANISM|-|-|-|-|
+|1. |Stand| Acrylic sheet|-|1|Laser cutting and bending|
+|2. |Base| Wood or foam sheet|-|1|Laser cutting and bending|
+|3. |Support stand| Acrylic sheet|-|1|Laser cutting and bending|
+|4. |Linkage and dc gear| Acrylic sheet|-|2|Laser cutting and bending|
+|5. |Rack gear| Acrylic sheet|-|1|Laser cutting and bending|
+|6. |Pinion gear| Acrylic sheet|-|1|Laser cutting and bending|
 
