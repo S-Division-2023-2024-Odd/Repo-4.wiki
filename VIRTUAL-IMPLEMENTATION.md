@@ -63,6 +63,8 @@
 ![Screenshot (12)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/1f7565fa-72be-492b-a75f-26576742f184)
 ![Screenshot (13)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/737e5719-991e-4a9e-9246-1945652db1f4)
 
+# FLOW CHART
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/2813e886-66e5-4b74-bcfd-232c755c9a17)
 
 
 
