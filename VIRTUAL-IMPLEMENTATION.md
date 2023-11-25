@@ -74,6 +74,21 @@
 
 # SCOTCH YOKE MECHANISM
 ## 2D sketches
+![WhatsApp Image 2023-11-25 at 14 54 34_66b010b3](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/8195f89b-0e8f-4e0b-9651-f6160e829dca)
+![WhatsApp Image 2023-11-25 at 14 54 34_84cc79a9](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/c53e12c0-f26d-4d51-a6f4-d3b2a27e1ce8)
+![WhatsApp Image 2023-11-25 at 14 54 34_9fb4472f](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/97b4ac0a-584d-44e1-a7bc-b1707beacb12)
+![WhatsApp Image 2023-11-25 at 14 54 34_378b03e0](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/a10ef2a8-7d0a-4458-b559-4f9f3d7f5888)
+![WhatsApp Image 2023-11-25 at 14 54 34_83a7dd1e](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/494d9359-b2f2-46e8-b327-c2ee761d703a)
+## 3D MODEL
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/8f13f976-3897-4a29-ba77-04a969d66110)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/53670a6c-0009-4fd9-b2e8-c25e64898d4d)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/e7da5e24-78f8-4e7e-902b-fd5dbb98b10f)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/be95652b-92cf-4914-87ff-caa230bc2c94)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/33c8987c-a017-41d3-bb9b-1a4750974edb)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/94293fc8-cc2b-44a2-a23d-806f7801f3b4)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/3c4662cf-b2db-442d-b4d8-939a7bbd248c)
+
+
 
 # FLOW CHART
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/2813e886-66e5-4b74-bcfd-232c755c9a17)
@@ -103,12 +118,12 @@
 |7. |Jumper Wires| Off the shelf component| Male to female and male to male| 1 pack|
 |8. |Nuts and bolts| Off the shelf component|-|-|
 |A. |SLIDER CRANK MECHANISM|-|-|-|-|
-|1. |Base/ground| Acrylic sheet|(100x50x15) mm|1|Laser cutting and bending|
-|2. |Slider| Acrylic sheet|(30x30x10) mm+(10x8) mm|1|Laser cutting and bending|
-|3. |Connecting rod| Acrylic sheet|(148x12x15) mm|1|Laser cutting and bending|
-|4. |Right crank| Acrylic sheet|(70x12x15) mm|1|Laser cutting and bending|
-|5. |Pin| Acrylic sheet|(16x10) mm|1|Laser cutting and bending|
-|6. |-| Acrylic sheet|(80x50x10)mm|1|Laser cutting and bending|
+|1. |-| Acrylic sheet|(100x50x15) mm|1|Laser cutting and bending|
+|2. |-| Acrylic sheet|(30x30x10) mm+(10x8) mm|1|Laser cutting and bending|
+|3. |-| Acrylic sheet||1|Laser cutting and bending|
+|4. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|5. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|6. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |B. |RATCHET MECHANISM|-|-|-|-|
 |1. |Ratchet| Acrylic sheet|-|1|Laser cutting and bending|
 |2. |Stand for ratchet| Acrylic sheet|-|1|Laser cutting and bending|
