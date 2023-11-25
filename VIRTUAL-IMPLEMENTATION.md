@@ -1,5 +1,5 @@
 # 2D & 3D MODELLING:
-  1.SLIDER CRANK MECHANISM:
+##1.SLIDER CRANK MECHANISM:
   2D SKETCHES:
 ![WhatsApp Image 2023-11-24 at 16 25 23_11937288](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/14d4f637-5b6f-4366-9142-9e5c215717e6)
 ![WhatsApp Image 2023-11-24 at 16 25 24_3840f00c](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bde42044-7683-4dcd-9189-a7493d388d9e)
@@ -17,7 +17,7 @@
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/ab923a2d-6ec7-4dec-a269-92134edebb58)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147844015/f70ceeb3-112a-46e7-bda4-287ddec4923e)
 
-2. RATCHET MECHANISM:
+## 2. RATCHET MECHANISM:
 3D MODELLING:
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/e14a545c-3db0-481f-991e-b0f5327c3448)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/b3abee68-acc5-4c27-b96d-ce186df94f9c)
@@ -33,8 +33,8 @@
 ![WhatsApp Image 2023-11-24 at 21 04 55_7d61cb9a](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/bb6a5cb8-9779-48dd-aba9-e534d6a956f4)
 ![WhatsApp Image 2023-11-24 at 21 05 10_8cf2e460](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147500237/89decddc-bd6b-42fe-b3e3-e36d51a1efa4)
 
-3.GRASHOP'S CRANCK ROCKER MECHANISM:
-   2D MODELS:-
+## 3.GRASHOP'S CRANCK ROCKER MECHANISM:
+   2D SKETCHES:-
 
 ![WhatsApp Image 2023-11-24 at 23 31 46_c9694f6b](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/b0324efc-62ee-4161-b59f-d838f4d93278)
 ![WhatsApp Image 2023-11-24 at 23 33 53_27b17e68](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/74fbe055-ec4c-4779-bd8d-327cf6308f89)
@@ -70,11 +70,10 @@
 
 
 # CIRCUIT DIAGRAM:
+
 ![Screenshot (217)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/64061031-2b7e-4951-a98d-5cb37c4a21e3)
+
 ![Screenshot (218)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/163c496a-4898-4055-969b-300d092d6c14)
-
-
-
 
 # FLOW CHART:
 
@@ -90,9 +89,9 @@
 |7. |Jumper Wires| Off the shelf component| Male to female and male to male| 1 pack|
 |8. |Nuts and bolts| Off the shelf component|-|-|
 |A. |SLIDER CRANK MECHANISM|-|-|-|-|
-|1. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|2. |-| Acrylic sheet|-|1|Laser cutting and bending|
-|3. |-| Acrylic sheet|-|1|Laser cutting and bending|
+|1. |-| Acrylic sheet|(100x50x15) mm|1|Laser cutting and bending|
+|2. |-| Acrylic sheet|(30x30x10) mm+(10x8) mm|1|Laser cutting and bending|
+|3. |-| Acrylic sheet||1|Laser cutting and bending|
 |4. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |5. |-| Acrylic sheet|-|1|Laser cutting and bending|
 |6. |-| Acrylic sheet|-|1|Laser cutting and bending|
@@ -102,11 +101,12 @@
 |3. |Pawl| Acrylic sheet|-|1|Laser cutting and bending|
 |4. |Stand for Pawl| Acrylic sheet|-|1|Laser cutting and bending|
 |5. |Handle| Acrylic sheet|-|1|Laser cutting and bending|
-|C. |CRANK ROCKER MECHANISM|-|-|-|-|
-|1. |Stand| Acrylic sheet|-|1|Laser cutting and bending|
-|2. |Base| Wood or foam sheet|-|1|Laser cutting and bending|
-|3. |Support stand| Acrylic sheet|-|1|Laser cutting and bending|
-|4. |Linkage and dc gear| Acrylic sheet|-|2|Laser cutting and bending|
-|5. |Rack gear| Acrylic sheet|-|1|Laser cutting and bending|
-|6. |Pinion gear| Acrylic sheet|-|1|Laser cutting and bending|
+|C. |GRASHOP'S CRANK ROCKER MECHANISM|-|-|-|-|
+|1. |Stand| Acrylic sheet|(20X10X7.5)mm|1|Laser cutting and bending|
+|2. |Base| Wood or foam sheet|(15X10)mm|1|Laser cutting and bending|
+|3. |Support stand| Acrylic sheet|(8x10)mm|1|Laser cutting and bending|
+|4. |Linkage and dc gear| Acrylic sheet|(14x7.5x0.5)mm and d-6mm t-1.5mm|2|Laser cutting and bending|
+|5. |Rack gear| Acrylic sheet|(15x2x2+2)mm|1|Laser cutting and bending|
+|6. |Pinion gear| Acrylic sheet|(8x15)mm|1|Laser cutting and bending|
+|D. |
 
