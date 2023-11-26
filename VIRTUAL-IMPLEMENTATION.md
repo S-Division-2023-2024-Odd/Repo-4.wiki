@@ -64,6 +64,14 @@
 ![Screenshot (13)](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147792908/737e5719-991e-4a9e-9246-1945652db1f4)
 
 # 4 HOOKE`S JOINT MECHANISM
+2D SKETCHES
+![WhatsApp Image 2023-11-26 at 15 07 23_19d21a79](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/a6d74f5d-7deb-47ac-b398-ebb957516fa3)
+![WhatsApp Image 2023-11-26 at 15 07 24_76bb5c6c](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/778df0c5-1735-4681-bc66-fe7e7a667d8c)
+![WhatsApp Image 2023-11-26 at 15 07 24_c10b3e21](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/15eb4ec1-db36-4643-83ff-cc377b83c007)
+![WhatsApp Image 2023-11-26 at 15 07 24_48871409](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/8d67f2e9-0b4c-4dea-a8e6-620be23adfc6)
+![WhatsApp Image 2023-11-26 at 15 07 25_08ac0c8e](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/d5daba00-e0e7-4580-80c0-9c2eb00985e3)
+![WhatsApp Image 2023-11-26 at 15 07 37_2712d85f](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/f529efb4-f565-4942-afc3-fbe1ea34d81d)
+
 3D MODELS
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/b4e28c9a-b694-4d5f-8494-3942ca58f275)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/21531e39-fa22-47ee-9f13-9882c96fd581)
@@ -72,7 +80,7 @@
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/c1a90975-3e34-4dac-9271-5491b45dd84f)
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/148984847/2f41eb4c-c63d-4ff3-8a2d-18bda3dcc805)
 
-# SCOTCH YOKE MECHANISM
+# 5 SCOTCH YOKE MECHANISM
 ## 2D sketches
 ![WhatsApp Image 2023-11-25 at 14 54 34_66b010b3](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/8195f89b-0e8f-4e0b-9651-f6160e829dca)
 ![WhatsApp Image 2023-11-25 at 14 54 34_84cc79a9](https://github.com/S-Division-2023-2024-Odd/Repo-4/assets/147499996/c53e12c0-f26d-4d51-a6f4-d3b2a27e1ce8)
