@@ -140,11 +140,19 @@
 |4. |Stand for Pawl| Acrylic sheet|-|1|Laser cutting and bending|
 |5. |Handle| Acrylic sheet|-|1|Laser cutting and bending|
 |C. |GRASHOP'S CRANK ROCKER MECHANISM|-|-|-|-|
-|1. |Stand| Acrylic sheet|(20X10X7.5)mm|1|Laser cutting and bending|
-|2. |Base| Wood or foam sheet|(15X10)mm|1|Laser cutting and bending|
-|3. |Support stand| Acrylic sheet|(8x10)mm|1|Laser cutting and bending|
-|4. |Linkage and dc gear| Acrylic sheet|(14x7.5x0.5)mm and d-6mm t-1.5mm|2|Laser cutting and bending|
-|5. |Rack gear| Acrylic sheet|(15x2x2+2)mm|1|Laser cutting and bending|
-|6. |Pinion gear| Acrylic sheet|(8x15)mm|1|Laser cutting and bending|
-|D. |
-
+|1. |Stand| Acrylic sheet|(20X10X7.5) mm|1|Laser cutting and bending|
+|2. |Base| Wood or foam sheet|(15X10) mm|1|Laser cutting and bending|
+|3. |Support stand| Acrylic sheet|(8x10) mm|1|Laser cutting and bending|
+|4. |Linkage and dc gear| Acrylic sheet|(14x7.5x0.5) mm and d-6mm t-1.5mm|2|Laser cutting and bending|
+|5. |Rack gear| Acrylic sheet|(15x2x2+2) mm|1|Laser cutting and bending|
+|6. |Pinion gear| Acrylic sheet|(8x15) mm|1|
+|D. |SKOTCH YOKE MECHANISM|-|-|-|-|
+|1. |Circular disk| Acrylic sheet|-|1|Laser cutting and bending|
+|2. |Yoke rod| Acrylic sheet|-|Laser cutting and bending|
+|3. |Yoke stand| Acrylic sheet|-|Laser cutting and bending|
+|4. |Cylinder| Acrylic sheet|-|Laser cutting and bending|
+|5. |Disk stand| Acrylic sheet|-|Laser cutting and bending|
+|E. |HOOKE'S JOINT|-|-|-|-|
+|1. |
+|2. |
+|3. |
