@@ -126,6 +126,7 @@
 |6. |Motor drive| Relay double channel 5v|1|-|
 |7. |Jumper Wires| Off the shelf component| Male to female and male to male| 1 pack|
 |8. |Nuts and bolts| Off the shelf component|-|-|
+|9. |SERVO MOTOR| Off the shelf component|5V|1|-|
 |A. |SLIDER CRANK MECHANISM|-|-|-|-|
 |1. |Base/ground| Acrylic sheet|(100x50x15) mm|1|Laser cutting and bending|
 |2. |Slider| Acrylic sheet|(30x30x10) mm+(10x8) mm|1|Laser cutting and bending|
@@ -153,9 +154,9 @@
 |4. |Cylinder| Acrylic sheet|-|1|Laser cutting and bending|
 |5. |Disk stand| Acrylic sheet|-|1|Laser cutting and bending|
 |E. |HOOKE'S JOINT|-|-|-|-|
-|1. |-| Acrylic sheet|(20x16x2) mm|1|Laser cutting and bending|
-|2. |-| Acrylic sheet|(30X2) mm|1|Laser cutting and bending|
-|3. |-| Acrylic sheet|(5x2) mm|1|Laser cutting and bending|
-|4. |-| Acrylic sheet|(8x3x1) mm|1|Laser cutting and bending|
-|5. |-| Acrylic sheet|(4x4) mm|1|Laser cutting and bending|
+|1. |Gear| Acrylic sheet|(20x16x2) mm|1|Laser cutting and bending|
+|2. |Rod| Acrylic sheet|(30X2) mm|1|Laser cutting and bending|
+|3. |Spur gear| Acrylic sheet|(5x2) mm|3|Laser cutting and bending|
+|4. |Connecting rod| Acrylic sheet|(8x3x1) mm|1|Laser cutting and bending|
+|5. |Cube| Acrylic sheet|(4x4x4) mm|1|Laser cutting and bending|
 
