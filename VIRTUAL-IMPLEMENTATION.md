@@ -148,11 +148,14 @@
 |6. |Pinion gear| Acrylic sheet|(8x15) mm|1|
 |D. |SKOTCH YOKE MECHANISM|-|-|-|-|
 |1. |Circular disk| Acrylic sheet|-|1|Laser cutting and bending|
-|2. |Yoke rod| Acrylic sheet|-|Laser cutting and bending|
-|3. |Yoke stand| Acrylic sheet|-|Laser cutting and bending|
-|4. |Cylinder| Acrylic sheet|-|Laser cutting and bending|
-|5. |Disk stand| Acrylic sheet|-|Laser cutting and bending|
+|2. |Yoke rod| Acrylic sheet|-|1|Laser cutting and bending|
+|3. |Yoke stand| Acrylic sheet|-|1|Laser cutting and bending|
+|4. |Cylinder| Acrylic sheet|-|1|Laser cutting and bending|
+|5. |Disk stand| Acrylic sheet|-|1|Laser cutting and bending|
 |E. |HOOKE'S JOINT|-|-|-|-|
-|1. |
-|2. |
-|3. |
+|1. |-| Acrylic sheet|(20x16x2) mm|1|Laser cutting and bending|
+|2. |-| Acrylic sheet|(30X2) mm|1|Laser cutting and bending|
+|3. |-| Acrylic sheet|(5x2) mm|1|Laser cutting and bending|
+|4. |-| Acrylic sheet|(8x3x1) mm|1|Laser cutting and bending|
+|5. |-| Acrylic sheet|(4x4) mm|1|Laser cutting and bending|
+
